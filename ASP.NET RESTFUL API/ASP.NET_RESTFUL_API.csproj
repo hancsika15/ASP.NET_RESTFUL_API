@@ -18,9 +18,4 @@
     <PackageReference Include="NSwag.AspNetCore" Version="14.6.0" />
   </ItemGroup>
 
-  <ItemGroup>
-    <Folder Include="wwwroot\css\" />
-    <Folder Include="wwwroot\js\" />
-  </ItemGroup>
-
 </Project>
